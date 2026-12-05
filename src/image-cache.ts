@@ -417,16 +417,31 @@ export async function bulkImport(
  *  while we're loading the cached blob), then swaps to a blob URL once
  *  available. On any error, returns the remote URL — the consumer can render
  *  it normally and let onError fall through to a placeholder. */
+/** What the hook last resolved, tagged with the path it was resolved FOR. */
+export interface ResolvedImage { path: string; url: string }
+
+/** The URL to render for `relativePath` given the hook's last resolution.
+ *  A resolution for a different path is never used: card lists are keyed by
+ *  position, so one mounted Card is handed a new card whenever its slot
+ *  changes hands, and the hook's state then still holds the PREVIOUS card's
+ *  art. Rendering it showed the old card's picture under the new card — for a
+ *  moment while the new art loaded, and for good if that load failed (#116). */
+export function urlForPath(resolved: ResolvedImage | null, relativePath: string, fallback: string): string {
+  return resolved && resolved.path === relativePath ? resolved.url : fallback;
+}
+
 export function useCachedImage(relativePath: string, retryTick: number = 0): string {
-  const [url, setUrl] = useState<string>(() => remoteUrlFor(relativePath));
+  const [resolved, setResolved] = useState<ResolvedImage | null>(null);
   useEffect(() => {
     let cancelled = false;
     getImageBlobUrl(relativePath)
-      .then(blobUrl => { if (!cancelled) setUrl(blobUrl); })
-      .catch(() => { /* keep the initial remote-URL fallback */ });
+      .then(blobUrl => { if (!cancelled) setResolved({ path: relativePath, url: blobUrl }); })
+      // Failed: drop whatever was resolved so the caller falls back to the
+      // remote URL / named placeholder instead of a stale or revoked blob URL.
+      .catch(() => { if (!cancelled) setResolved(null); });
     return () => { cancelled = true; };
     // retryTick changes force a re-fetch (e.g., when an <img> errors and
     // the caller calls clearImageBlobUrl then bumps the tick).
   }, [relativePath, retryTick]);
-  return url;
+  return urlForPath(resolved, relativePath, remoteUrlFor(relativePath));
 }
