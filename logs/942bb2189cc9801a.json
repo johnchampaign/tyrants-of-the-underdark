@@ -1,0 +1,394 @@
+{
+  "publishedAt": "2026-12-07T02:07:09.891Z",
+  "source": "browser-bulk-upload",
+  "hash": "942bb2189cc9801a4b123deba60505cd0adcca779fcd8403962d89ef564f138e",
+  "meta": {
+    "numPlayers": 2,
+    "halfDecks": [
+      "drow",
+      "dragons"
+    ],
+    "aiStyles": [
+      "hard"
+    ],
+    "archivedAt": "2026-12-05T22:21:49.627Z"
+  },
+  "game": {
+    "schemaVersion": 1,
+    "aiVersion": "c5fcba1",
+    "buildTime": "2026-12-05T18:08:31.507Z",
+    "source": "browser-archive",
+    "numPlayers": 2,
+    "halfDecks": [
+      "drow",
+      "dragons"
+    ],
+    "aiStyles": [
+      "hard"
+    ],
+    "firstPlayerId": "1",
+    "endGameTriggeredAtTurn": null,
+    "scores": {
+      "0": {
+        "sites": 0,
+        "sitesDetail": [],
+        "totalControl": 0,
+        "totalControlDetail": [],
+        "trophies": 0,
+        "trophiesDetail": {
+          "black": 0,
+          "red": 0,
+          "orange": 0,
+          "blue": 0,
+          "white": 0
+        },
+        "deckVp": 0,
+        "deckVpDetail": [],
+        "innerCircleVp": 0,
+        "innerCircleVpDetail": [],
+        "vpTokens": 0,
+        "riderBonuses": [],
+        "total": 0
+      },
+      "1": {
+        "sites": 3,
+        "sitesDetail": [
+          {
+            "site": "Ched Nasad",
+            "vp": 3
+          }
+        ],
+        "totalControl": 0,
+        "totalControlDetail": [],
+        "trophies": 0,
+        "trophiesDetail": {
+          "black": 0,
+          "red": 0,
+          "orange": 0,
+          "blue": 0,
+          "white": 0
+        },
+        "deckVp": 2,
+        "deckVpDetail": [
+          {
+            "card": "Chosen of Lolth",
+            "count": 1,
+            "vpEach": 2,
+            "vp": 2
+          }
+        ],
+        "innerCircleVp": 0,
+        "innerCircleVpDetail": [],
+        "vpTokens": 0,
+        "riderBonuses": [],
+        "total": 5
+      }
+    },
+    "players": {
+      "0": {
+        "color": "purple",
+        "vp": 0,
+        "barracksLeft": 39,
+        "trophyHall": {
+          "black": 0,
+          "red": 0,
+          "orange": 0,
+          "blue": 0,
+          "white": 0
+        },
+        "deckSize": 5,
+        "discardSize": 0,
+        "handSize": 5,
+        "innerCircleSize": 0
+      },
+      "1": {
+        "color": "red",
+        "vp": 0,
+        "barracksLeft": 38,
+        "trophyHall": {
+          "black": 0,
+          "red": 0,
+          "orange": 0,
+          "blue": 0,
+          "white": 0
+        },
+        "deckSize": 0,
+        "discardSize": 6,
+        "handSize": 5,
+        "innerCircleSize": 0
+      }
+    },
+    "finalSiteControl": {
+      "blingdenstone": null,
+      "gracklstugh": null,
+      "skullport": null,
+      "chasmleap": null,
+      "menzoberranzan": null,
+      "mantol-derith": null,
+      "araumycos": null,
+      "eryndlyn": null,
+      "labyrinth": null,
+      "halls-legion": null,
+      "ched-nasad": "red",
+      "llacerellyn": null,
+      "tsenviilyq": null,
+      "everfire": null,
+      "kanaglym": null
+    },
+    "finalControlMarkers": {},
+    "finalTroops": {
+      "blingdenstone:0": "white",
+      "blingdenstone:1": "white",
+      "gracklstugh:0": "white",
+      "gracklstugh:1": "white",
+      "skullport:0": "white",
+      "skullport:1": "white",
+      "menzoberranzan:0": "white",
+      "menzoberranzan:1": "white",
+      "menzoberranzan:2": "white",
+      "mantol-derith:0": "white",
+      "mantol-derith:1": "white",
+      "mantol-derith:2": "purple",
+      "araumycos:0": "white",
+      "araumycos:1": "white",
+      "araumycos:2": "white",
+      "araumycos:3": "white",
+      "labyrinth:0": "white",
+      "halls-legion:1": "white",
+      "ched-nasad:0": "red",
+      "tsenviilyq:0": "white",
+      "tsenviilyq:1": "white",
+      "tsenviilyq:2": "white",
+      "araumycos-laby:0": "white",
+      "mantol-blingden:0": "white",
+      "araumycos-chasm:0": "white",
+      "llacerellyn-ched-nasad:1": "red",
+      "ched-nasad-araumycos:0": "white",
+      "araumycos-eryndlyn:0": "white"
+    },
+    "finalSpies": {},
+    "turnLogs": [],
+    "snapshots": [
+      {
+        "turn": 1,
+        "playerId": "0",
+        "color": "purple",
+        "codec": "eyJmaXJzdFBsYXllcklkIjoiMCIsIm1hcmtldCI6eyJkZWNrIjpbeyJkZWNrIjoiZHJvdyIsInNsb3QiOjEwLCJuYW1lIjoiQmxhY2tndWFyZCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMTAtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6NSwibmFtZSI6IkFkdm9jYXRlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8wNS11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjoxNywibmFtZSI6IkVuY2hhbnRlciBvZiBUaGF5IiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8xNy11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjozMSwibmFtZSI6IldhdGNoZXIgb2YgVGhheSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMzEtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MTQsIm5hbWUiOiJDaG9zZW4gb2YgTG9sdGgiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzE0LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjM2LCJuYW1lIjoiU3B5IE1hc3RlciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMzYtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MiwibmFtZSI6IkFkdmFuY2UgU2NvdXQiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzAyLXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjEyLCJuYW1lIjoiRHJhZ29uIEN1bHRpc3QiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzEyLXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjI1LCJuYW1lIjoiUmF0aCBNb2RhciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMjUtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MjMsIm5hbWUiOiJJbmZvcm1hdGlvbiBCcm9rZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzIzLXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjksIm5hbWUiOiJCbGFja2d1YXJkIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8wOS11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjoxMywibmFtZSI6IkNob3NlbiBvZiBMb2x0aCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMTMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MTksIm5hbWUiOiJHcmVlbiBEcmFnb24iLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzE5LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjE0LCJuYW1lIjoiRHJhZ29uY2xhdyIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMTQtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6NSwibmFtZSI6IkJsdWUgV3lybWxpbmciLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzA1LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjIwLCJuYW1lIjoiRHJvdyBOZWdvdGlhdG9yIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8yMC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjozMywibmFtZSI6IlNwZWxsc3Bpbm5lciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMzMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MjYsIm5hbWUiOiJSZWQgRHJhZ29uIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8yNi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjozOCwibmFtZSI6IlVuZGVyZGFyayBSYW5nZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzM4LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjI4LCJuYW1lIjoiUmVkIFd5cm1saW5nIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8yOC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjoxNSwibmFtZSI6IkNvdW5jaWwgTWVtYmVyIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8xNS11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90Ijo0LCJuYW1lIjoiQWR2b2NhdGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzA0LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjI5LCJuYW1lIjoiTWF0cm9uIE1vdGhlciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMjktdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MzAsIm5hbWUiOiJNZXJjZW5hcnkgU3F1YWQiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzMwLXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjMsIm5hbWUiOiJCbHVlIERyYWdvbiIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMDMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MTEsIm5hbWUiOiJCb3VudHkgSHVudGVyIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8xMS11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjozNCwibmFtZSI6IlNwZWxsc3Bpbm5lciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMzQtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MjcsIm5hbWUiOiJSZWQgV3lybWxpbmciLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzI3LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjMsIm5hbWUiOiJBZHZvY2F0ZSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMDMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MjEsIm5hbWUiOiJHcmVlbiBXeXJtbGluZyIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMjEtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MzUsIm5hbWUiOiJXaGl0ZSBXeXJtbGluZyIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMzUtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6OCwibmFtZSI6IkJsYWNrZ3VhcmQiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzA4LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjI5LCJuYW1lIjoiU2V2ZXJpbiBTaWxyYWppbiIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMjktdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6OSwibmFtZSI6IkN1bHQgRmFuYXRpYyIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMDktdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MTMsIm5hbWUiOiJEcmFnb24gQ3VsdGlzdCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMTMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MCwibmFtZSI6IkJsYWNrIERyYWdvbiIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMDAtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MTcsIm5hbWUiOiJEb3BwZWxnYW5nZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzE3LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjMyLCJuYW1lIjoiV2F0Y2hlciBvZiBUaGF5IiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8zMi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjowLCJuYW1lIjoiQWR2YW5jZSBTY291dCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMDAtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MjQsIm5hbWUiOiJJbmZvcm1hdGlvbiBCcm9rZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzI0LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjM5LCJuYW1lIjoiV3lybXNwZWFrZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzM5LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjE4LCJuYW1lIjoiRG9wcGVsZ2FuZ2VyIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8xOC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjoxNiwibmFtZSI6IkRlYXRoYmxhZGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzE2LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjgsIm5hbWUiOiJDdWx0IEZhbmF0aWMiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzA4LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjM3LCJuYW1lIjoiVW5kZXJkYXJrIFJhbmdlciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMzctdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MTgsIm5hbWUiOiJFbmNoYW50ZXIgb2YgVGhheSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMTgtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MiwibmFtZSI6IkJsYWNrIFd5cm1saW5nIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8wMi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjoyMCwibmFtZSI6IkdyZWVuIFd5cm1saW5nIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8yMC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjozMywibmFtZSI6IldoaXRlIERyYWdvbiIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMzMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MzcsIm5hbWUiOiJXeXJtc3BlYWtlciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMzctdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MzgsIm5hbWUiOiJXeXJtc3BlYWtlciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMzgtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6NywibmFtZSI6IkNsZXJpYyBvZiBMYW9nemVkIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8wNy11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjozOSwibmFtZSI6IldlYXBvbm1hc3RlciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMzktdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MjIsIm5hbWUiOiJJbmZpbHRyYXRvciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMjItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MTEsIm5hbWUiOiJEcmFnb24gQ3VsdGlzdCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMTEtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MjcsIm5hbWUiOiJNYXN0ZXIgb2YgTWVsZWUtTWFndGhlcmUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzI3LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjYsIm5hbWUiOiJBZHZvY2F0ZSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMDYtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MTIsIm5hbWUiOiJCb3VudHkgSHVudGVyIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8xMi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjoxOSwibmFtZSI6IkRyb3cgTmVnb3RpYXRvciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMTktdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6NCwibmFtZSI6IkJsdWUgV3lybWxpbmciLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzA0LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjE2LCJuYW1lIjoiRW5jaGFudGVyIG9mIFRoYXkiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzE2LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjMyLCJuYW1lIjoiU3BlbGxzcGlubmVyIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8zMi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90Ijo3LCJuYW1lIjoiQmxhY2tndWFyZCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMDctdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MSwibmFtZSI6IkFkdmFuY2UgU2NvdXQiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzAxLXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjI1LCJuYW1lIjoiSW5xdWlzaXRvciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMjUtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6NiwibmFtZSI6IkNsZXJpYyBvZiBMYW9nemVkIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8wNi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjoyMywibmFtZSI6IktvYm9sZCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMjMtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MzEsIm5hbWUiOiJNZXJjZW5hcnkgU3F1YWQiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzMxLXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjI0LCJuYW1lIjoiS29ib2xkIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8yNC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjoxMCwibmFtZSI6IkRyYWdvbiBDdWx0aXN0IiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8xMC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyb3ciLCJzbG90IjozNSwibmFtZSI6IlNweSBNYXN0ZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzM1LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJvdyIsInNsb3QiOjI2LCJuYW1lIjoiTWFzdGVyIG9mIE1lbGVlLU1hZ3RoZXJlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJvdy8yNi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjozNCwibmFtZSI6IldoaXRlIFd5cm1saW5nIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8zNC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjoxLCJuYW1lIjoiQmxhY2sgV3lybWxpbmciLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzAxLXVubmFtZWQuanBnIn1dLCJyb3ciOlt7ImRlY2siOiJkcmFnb25zIiwic2xvdCI6MTUsIm5hbWUiOiJEcmFnb25jbGF3IiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8xNS11bm5hbWVkLmpwZyJ9LHsiZGVjayI6ImRyYWdvbnMiLCJzbG90IjoyMiwibmFtZSI6IktvYm9sZCIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2RyYWdvbnMvMjItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MjEsIm5hbWUiOiJJbmZpbHRyYXRvciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL2Ryb3cvMjEtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJkcm93Iiwic2xvdCI6MjgsIm5hbWUiOiJNYXN0ZXJzIG9mIFNvcmNlcmUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcm93LzI4LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjM2LCJuYW1lIjoiV2hpdGUgV3lybWxpbmciLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9kcmFnb25zLzM2LXVubmFtZWQuanBnIn0seyJkZWNrIjoiZHJhZ29ucyIsInNsb3QiOjMwLCJuYW1lIjoiV2F0Y2hlciBvZiBUaGF5IiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvZHJhZ29ucy8zMC11bm5hbWVkLmpwZyJ9XX0sImF1eFN0YWNrcyI6eyJob3VzZUd1YXJkcyI6MTUsInByaWVzdGVzc2VzIjoxNX0sInBsYXllcnMiOnsiMCI6eyJjb2xvciI6InB1cnBsZSIsImRlY2siOlt7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0MiwibmFtZSI6Ik5vYmxlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvc3RhcnRlci0xLzQyLXVubmFtZWQuanBnIn0seyJkZWNrIjoic3RhcnRlci0xIiwic2xvdCI6NDIsIm5hbWUiOiJOb2JsZSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80Mi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQ0LCJuYW1lIjoiU29sZGllciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80NC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQyLCJuYW1lIjoiTm9ibGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0NCwibmFtZSI6IlNvbGRpZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDQtdW5uYW1lZC5qcGcifV0sImhhbmQiOlt7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0NCwibmFtZSI6IlNvbGRpZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDQtdW5uYW1lZC5qcGcifSx7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0MiwibmFtZSI6Ik5vYmxlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvc3RhcnRlci0xLzQyLXVubmFtZWQuanBnIn0seyJkZWNrIjoic3RhcnRlci0xIiwic2xvdCI6NDIsIm5hbWUiOiJOb2JsZSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80Mi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQyLCJuYW1lIjoiTm9ibGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0MiwibmFtZSI6Ik5vYmxlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvc3RhcnRlci0xLzQyLXVubmFtZWQuanBnIn1dLCJkaXNjYXJkIjpbXSwiaW5uZXJDaXJjbGUiOltdLCJjYXJkc1BsYXllZCI6W10sInRyb3BoeUhhbGwiOnsiYmxhY2siOjAsInJlZCI6MCwib3JhbmdlIjowLCJibHVlIjowLCJ3aGl0ZSI6MH0sImJhcnJhY2tzTGVmdCI6NDAsInNwaWVzTGVmdCI6NSwicG93ZXIiOjAsImluZmx1ZW5jZSI6MCwidnAiOjB9LCIxIjp7ImNvbG9yIjoicmVkIiwiZGVjayI6W3siZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQ0LCJuYW1lIjoiU29sZGllciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80NC11bm5hbWVkLmpwZyJ9LHsiZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQyLCJuYW1lIjoiTm9ibGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0MiwibmFtZSI6Ik5vYmxlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvc3RhcnRlci0xLzQyLXVubmFtZWQuanBnIn0seyJkZWNrIjoic3RhcnRlci0xIiwic2xvdCI6NDIsIm5hbWUiOiJOb2JsZSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80Mi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQ0LCJuYW1lIjoiU29sZGllciIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80NC11bm5hbWVkLmpwZyJ9XSwiaGFuZCI6W3siZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQyLCJuYW1lIjoiTm9ibGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0MiwibmFtZSI6Ik5vYmxlIiwiaW1hZ2UiOiJhc3NldHMvY2FyZHMvc3RhcnRlci0xLzQyLXVubmFtZWQuanBnIn0seyJkZWNrIjoic3RhcnRlci0xIiwic2xvdCI6NDIsIm5hbWUiOiJOb2JsZSIsImltYWdlIjoiYXNzZXRzL2NhcmRzL3N0YXJ0ZXItMS80Mi11bm5hbWVkLmpwZyJ9LHsiZGVjayI6InN0YXJ0ZXItMSIsInNsb3QiOjQyLCJuYW1lIjoiTm9ibGUiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDItdW5uYW1lZC5qcGcifSx7ImRlY2siOiJzdGFydGVyLTEiLCJzbG90Ijo0NCwibmFtZSI6IlNvbGRpZXIiLCJpbWFnZSI6ImFzc2V0cy9jYXJkcy9zdGFydGVyLTEvNDQtdW5uYW1lZC5qcGcifV0sImRpc2NhcmQiOltdLCJpbm5lckNpcmNsZSI6W10sImNhcmRzUGxheWVkIjpbXSwidHJvcGh5SGFsbCI6eyJibGFjayI6MCwicmVkIjowLCJvcmFuZ2UiOjAsImJsdWUiOjAsIndoaXRlIjowfSwiYmFycmFja3NMZWZ0Ijo0MCwic3BpZXNMZWZ0Ijo1LCJwb3dlciI6MCwiaW5mbHVlbmNlIjowLCJ2cCI6MH19LCJsb2ciOlt7InNlcSI6MCwidHVybiI6MCwic2lkZSI6IjAiLCJraW5kIjoiZ2FtZS5zdGFydCIsIm1zZyI6IkdhbWUgc3RhcnRlZC4gUDEgKHB1cnBsZSkgZ29lcyBmaXJzdC4iLCJwYXlsb2FkIjp7ImZpcnN0U2VhdCI6MH19LHsic2VxIjoxLCJ0dXJuIjoxLCJzaWRlIjoiMCIsImtpbmQiOiJ0dXJuLnN0YXJ0IiwibXNnIjoiVHVybjogUDEgKHB1cnBsZSkiLCJwYXlsb2FkIjp7InBsYXllciI6IjAiLCJjb2xvciI6InB1cnBsZSJ9fV0sInBlbmRpbmdDaG9pY2UiOm51bGwsInBhdXNlZEhhbmRsZXJTdGF0ZSI6bnVsbCwidHJvb3BzIjp7ImJsaW5nZGVuc3RvbmU6MCI6IndoaXRlIiwiYmxpbmdkZW5zdG9uZToxIjoid2hpdGUiLCJncmFja2xzdHVnaDowIjoid2hpdGUiLCJncmFja2xzdHVnaDoxIjoid2hpdGUiLCJncmFja2xzdHVnaDoyIjpudWxsLCJncmFja2xzdHVnaDozIjpudWxsLCJza3VsbHBvcnQ6MCI6IndoaXRlIiwic2t1bGxwb3J0OjEiOiJ3aGl0ZSIsInNrdWxscG9ydDoyIjpudWxsLCJza3VsbHBvcnQ6MyI6bnVsbCwic2t1bGxwb3J0OjQiOm51bGwsImNoYXNtbGVhcDowIjpudWxsLCJtZW56b2JlcnJhbnphbjowIjoid2hpdGUiLCJtZW56b2JlcnJhbnphbjoxIjoid2hpdGUiLCJtZW56b2JlcnJhbnphbjoyIjoid2hpdGUiLCJtZW56b2JlcnJhbnphbjozIjpudWxsLCJtZW56b2JlcnJhbnphbjo0IjpudWxsLCJtZW56b2JlcnJhbnphbjo1IjpudWxsLCJtYW50b2wtZGVyaXRoOjAiOiJ3aGl0ZSIsIm1hbnRvbC1kZXJpdGg6MSI6IndoaXRlIiwibWFudG9sLWRlcml0aDoyIjpudWxsLCJtYW50b2wtZGVyaXRoOjMiOm51bGwsIm1hbnRvbC1kZXJpdGg6NCI6bnVsbCwiYXJhdW15Y29zOjAiOiJ3aGl0ZSIsImFyYXVteWNvczoxIjoid2hpdGUiLCJhcmF1bXljb3M6MiI6IndoaXRlIiwiYXJhdW15Y29zOjMiOiJ3aGl0ZSIsImVyeW5kbHluOjAiOm51bGwsImVyeW5kbHluOjEiOm51bGwsImVyeW5kbHluOjIiOm51bGwsImxhYnlyaW50aDowIjoid2hpdGUiLCJsYWJ5cmludGg6MSI6bnVsbCwibGFieXJpbnRoOjIiOm51bGwsImhhbGxzLWxlZ2lvbjowIjpudWxsLCJoYWxscy1sZWdpb246MSI6IndoaXRlIiwiY2hlZC1uYXNhZDowIjpudWxsLCJjaGVkLW5hc2FkOjEiOm51bGwsImNoZWQtbmFzYWQ6MiI6bnVsbCwiY2hlZC1uYXNhZDozIjpudWxsLCJsbGFjZXJlbGx5bjowIjpudWxsLCJsbGFjZXJlbGx5bjoxIjpudWxsLCJ0c2VudmlpbHlxOjAiOiJ3aGl0ZSIsInRzZW52aWlseXE6MSI6IndoaXRlIiwidHNlbnZpaWx5cToyIjoid2hpdGUiLCJldmVyZmlyZTowIjpudWxsLCJldmVyZmlyZToxIjpudWxsLCJldmVyZmlyZToyIjpudWxsLCJrYW5hZ2x5bTowIjpudWxsLCJrYW5hZ2x5bToxIjpudWxsLCJrYW5hZ2x5bToyIjpudWxsLCJtZW56LW1hbnRvbDowIjpudWxsLCJtZW56LW1hbnRvbDoxIjpudWxsLCJtZW56LW1hbnRvbDoyIjpudWxsLCJhcmF1bXljb3MtbGFieTowIjoid2hpdGUiLCJhcmF1bXljb3MtbGFieToxIjpudWxsLCJtYW50b2wtYmxpbmdkZW46MCI6IndoaXRlIiwiYXJhdW15Y29zLWNoYXNtOjAiOiJ3aGl0ZSIsImNoYXNtLWdyYWNrbDowIjpudWxsLCJjaGFzbS1ncmFja2w6MSI6bnVsbCwiZXJ5bmRseW4ta2FuYWdseW06MCI6bnVsbCwiZXJ5bmRseW4ta2FuYWdseW06MSI6bnVsbCwibGxhYy10c2VuOjAiOm51bGwsImthbmFnbHltLXRzZW46MCI6bnVsbCwia2FuYWdseW0tdHNlbjoxIjpudWxsLCJrYW5hZ2x5bS1za3VsbHBvcnQ6MCI6bnVsbCwibGxhY2VyZWxseW4tY2hlZC1uYXNhZDowIjpudWxsLCJsbGFjZXJlbGx5bi1jaGVkLW5hc2FkOjEiOm51bGwsImhhbGxzLWxlZ2lvbi1ldmVyZmlyZTowIjpudWxsLCJldmVyZmlyZS1tZW56b2JlcnJhbnphbjowIjpudWxsLCJldmVyZmlyZS1tZW56b2JlcnJhbnphbjoxIjpudWxsLCJtZW56b2JlcnJhbnphbi1jaGFzbWxlYXA6MCI6bnVsbCwibWVuem9iZXJyYW56YW4tY2hhc21sZWFwOjEiOm51bGwsIm1hbnRvbC1kZXJpdGgtZ3JhY2tsc3R1Z2g6MCI6bnVsbCwiY2hlZC1uYXNhZC1oYWxscy1sZWdpb246MCI6bnVsbCwiY2hlZC1uYXNhZC1oYWxscy1sZWdpb246MSI6bnVsbCwibGxhY2VyZWxseW4tZXJ5bmRseW46MCI6bnVsbCwiY2hlZC1uYXNhZC1hcmF1bXljb3M6MCI6IndoaXRlIiwiYXJhdW15Y29zLWVyeW5kbHluOjAiOiJ3aGl0ZSIsImxhYnlyaW50aC1ncmFja2xzdHVnaDowIjpudWxsLCJza3VsbHBvcnQtbGFieXJpbnRoOjAiOm51bGwsInNrdWxscG9ydC1sYWJ5cmludGg6MSI6bnVsbCwiY2hhc21sZWFwLWV2ZXJmaXJlOjAiOm51bGx9LCJzcGllcyI6e30sInNpdGVDb250cm9sIjp7ImJsaW5nZGVuc3RvbmUiOm51bGwsImdyYWNrbHN0dWdoIjpudWxsLCJza3VsbHBvcnQiOm51bGwsImNoYXNtbGVhcCI6bnVsbCwibWVuem9iZXJyYW56YW4iOm51bGwsIm1hbnRvbC1kZXJpdGgiOm51bGwsImFyYXVteWNvcyI6bnVsbCwiZXJ5bmRseW4iOm51bGwsImxhYnlyaW50aCI6bnVsbCwiaGFsbHMtbGVnaW9uIjpudWxsLCJjaGVkLW5hc2FkIjpudWxsLCJsbGFjZXJlbGx5biI6bnVsbCwidHNlbnZpaWx5cSI6bnVsbCwiZXZlcmZpcmUiOm51bGwsImthbmFnbHltIjpudWxsfSwiYWN0aXZlU2l0ZXMiOlsiYmxpbmdkZW5zdG9uZSIsImdyYWNrbHN0dWdoIiwic2t1bGxwb3J0IiwiY2hhc21sZWFwIiwibWVuem9iZXJyYW56YW4iLCJtYW50b2wtZGVyaXRoIiwiYXJhdW15Y29zIiwiZXJ5bmRseW4iLCJsYWJ5cmludGgiLCJoYWxscy1sZWdpb24iLCJjaGVkLW5hc2FkIiwibGxhY2VyZWxseW4iLCJ0c2VudmlpbHlxIiwiZXZlcmZpcmUiLCJrYW5hZ2x5bSJdLCJhY3RpdmVTZWN0aW9ucyI6WyJjZW50ZXIiXSwiY29udHJvbE1hcmtlcnMiOnsibWVuem9iZXJyYW56YW4iOnsic2l0ZUlkIjoibWVuem9iZXJyYW56YW4iLCJob2xkZXIiOm51bGwsInNpZGUiOiJjb250cm9sIiwiY29udHJvbEluZmx1ZW5jZSI6MSwiY29udHJvbFZwIjowLCJ0b3RhbENvbnRyb2xJbmZsdWVuY2UiOjEsInRvdGFsQ29udHJvbFZwIjoyfSwiYXJhdW15Y29zIjp7InNpdGVJZCI6ImFyYXVteWNvcyIsImhvbGRlciI6bnVsbCwic2lkZSI6ImNvbnRyb2wiLCJjb250cm9sSW5mbHVlbmNlIjoxLCJjb250cm9sVnAiOjAsInRvdGFsQ29udHJvbEluZmx1ZW5jZSI6MSwidG90YWxDb250cm9sVnAiOjN9LCJ0c2VudmlpbHlxIjp7InNpdGVJZCI6InRzZW52aWlseXEiLCJob2xkZXIiOm51bGwsInNpZGUiOiJjb250cm9sIiwiY29udHJvbEluZmx1ZW5jZSI6MSwiY29udHJvbFZwIjowLCJ0b3RhbENvbnRyb2xJbmZsdWVuY2UiOjEsInRvdGFsQ29udHJvbFZwIjoxfX0sInNldHVwUGhhc2UiOnRydWUsInR1cm5Bc3BlY3RzUGxheWVkIjp7fSwiY2FyZHNQbGF5ZWRUaGlzVHVybiI6W10sInBlbmRpbmdFb3RQcm9tb3Rpb25zIjpbXSwicGVuZGluZ0VvdElubmVyQ2lyY2xlVnAiOltdLCJkZXZvdXJlZFBpbGUiOltdLCJtYXJrZXJJbmZsdWVuY2VHcmFudGVkVGhpc1R1cm4iOltdLCJtYXJrZXJUY0dyYW50ZWRUaGlzVHVybiI6W10sImFjdGl2ZVR1cm5Db2xvciI6InB1cnBsZSIsInR1cm5Mb2dTdGFydCI6MSwiZW5kR2FtZVRyaWdnZXJlZEF0VHVybiI6bnVsbCwibG9nVHVybiI6MSwibG9nU2lkZSI6IjAifQ=="
+      }
+    ],
+    "log": [
+      {
+        "seq": 0,
+        "turn": 0,
+        "side": "1",
+        "kind": "game.start",
+        "msg": "Game started. P2 (red) goes first.",
+        "payload": {
+          "firstSeat": 1
+        }
+      },
+      {
+        "seq": 1,
+        "turn": 1,
+        "side": "1",
+        "kind": "turn.start",
+        "msg": "Turn: P2 (red)",
+        "payload": {
+          "player": "1",
+          "color": "red"
+        }
+      },
+      {
+        "seq": 2,
+        "turn": 1,
+        "side": "1",
+        "kind": "troop.deploy",
+        "msg": "P2 deployed starting troop at Ched Nasad",
+        "payload": {
+          "site": "ched-nasad",
+          "setup": true
+        }
+      },
+      {
+        "seq": 3,
+        "turn": 2,
+        "side": "0",
+        "kind": "turn.start",
+        "msg": "Turn: P1 (purple)",
+        "payload": {
+          "player": "0",
+          "color": "purple"
+        }
+      },
+      {
+        "seq": 4,
+        "turn": 2,
+        "side": "0",
+        "kind": "troop.deploy",
+        "msg": "P1 deployed starting troop at Mantol-Derith",
+        "payload": {
+          "site": "mantol-derith",
+          "setup": true
+        }
+      },
+      {
+        "seq": 5,
+        "turn": 2,
+        "side": "0",
+        "kind": "note",
+        "msg": "Setup complete — game begins."
+      },
+      {
+        "seq": 6,
+        "turn": 3,
+        "side": "1",
+        "kind": "turn.start",
+        "msg": "Turn: P2 (red)",
+        "payload": {
+          "player": "1",
+          "color": "red"
+        }
+      },
+      {
+        "seq": 7,
+        "turn": 3,
+        "side": "1",
+        "kind": "card.play",
+        "msg": "P2 played Soldier",
+        "payload": {
+          "card": "Soldier"
+        }
+      },
+      {
+        "seq": 8,
+        "turn": 3,
+        "side": "1",
+        "kind": "power.gain",
+        "msg": "P2 +1 Power",
+        "payload": {
+          "amount": 1
+        }
+      },
+      {
+        "seq": 9,
+        "turn": 3,
+        "side": "1",
+        "kind": "card.play",
+        "msg": "P2 played Noble",
+        "payload": {
+          "card": "Noble"
+        }
+      },
+      {
+        "seq": 10,
+        "turn": 3,
+        "side": "1",
+        "kind": "influence.gain",
+        "msg": "P2 +1 Influence",
+        "payload": {
+          "amount": 1
+        }
+      },
+      {
+        "seq": 11,
+        "turn": 3,
+        "side": "1",
+        "kind": "card.play",
+        "msg": "P2 played Noble",
+        "payload": {
+          "card": "Noble"
+        }
+      },
+      {
+        "seq": 12,
+        "turn": 3,
+        "side": "1",
+        "kind": "influence.gain",
+        "msg": "P2 +1 Influence",
+        "payload": {
+          "amount": 1
+        }
+      },
+      {
+        "seq": 13,
+        "turn": 3,
+        "side": "1",
+        "kind": "card.play",
+        "msg": "P2 played Noble",
+        "payload": {
+          "card": "Noble"
+        }
+      },
+      {
+        "seq": 14,
+        "turn": 3,
+        "side": "1",
+        "kind": "influence.gain",
+        "msg": "P2 +1 Influence",
+        "payload": {
+          "amount": 1
+        }
+      },
+      {
+        "seq": 15,
+        "turn": 3,
+        "side": "1",
+        "kind": "card.play",
+        "msg": "P2 played Noble",
+        "payload": {
+          "card": "Noble"
+        }
+      },
+      {
+        "seq": 16,
+        "turn": 3,
+        "side": "1",
+        "kind": "influence.gain",
+        "msg": "P2 +1 Influence",
+        "payload": {
+          "amount": 1
+        }
+      },
+      {
+        "seq": 17,
+        "turn": 3,
+        "side": "1",
+        "kind": "troop.deploy",
+        "msg": "P2 deployed at llacerellyn-ched-nasad:1 (barracks: 38)",
+        "payload": {
+          "site": "llacerellyn-ched-nasad:1"
+        }
+      },
+      {
+        "seq": 18,
+        "turn": 3,
+        "side": "1",
+        "kind": "card.recruit",
+        "msg": "P2 recruited Chosen of Lolth",
+        "payload": {
+          "card": "Chosen of Lolth",
+          "from": "market"
+        }
+      },
+      {
+        "seq": 19,
+        "turn": 4,
+        "side": "0",
+        "kind": "turn.start",
+        "msg": "Turn: P1 (purple)",
+        "payload": {
+          "player": "0",
+          "color": "purple"
+        }
+      },
+      {
+        "seq": 20,
+        "turn": 4,
+        "side": null,
+        "kind": "system",
+        "msg": "[state loaded from codec]"
+      }
+    ],
+    "archivedAt": "2026-12-05T22:21:49.627Z"
+  }
+}
