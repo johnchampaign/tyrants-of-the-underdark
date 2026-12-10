@@ -92,8 +92,8 @@ export function decodeRow(codec: Codec<BgioState>, raw: string, schemaVersion: n
  *
  *  The store is a single Supabase project shared by every game on the hub —
  *  `/api/reports` served from this very deployment returns War of the Ring and
- *  Axis & Allies rows — and `listActiveGames()` has no app filter, so it hands
- *  back every unresolved game of every game. Decoding a foreign row with the
+ *  Axis & Allies rows. Since framework 0.61 `listActiveGames({ appId })` filters
+ *  on app_id, but a mislabelled or unlabelled row is still possible. Decoding a foreign row with the
  *  Tyrants adapter is not a clean failure either: `migrate()` only touches
  *  G.log, so a foreign state can sail through it and reach `currentActor`,
  *  which reads ctx.currentPlayer and returns null for anything without a
@@ -204,7 +204,10 @@ export async function sweepAbandonedSeats(opts: {
   // We keep the same clock ourselves instead, writing only to rows we have
   // positively identified as Tyrants games.
 
-  const allGames = await opts.store.listActiveGames();
+  // Framework 0.61+ filters the shared table to our app_id in the query, so
+  // foreign rows mostly never arrive. looksLikeTyrantsMeta / isTyrantsState
+  // stay as the guard: never write to a row we can't positively identify.
+  const allGames = await opts.store.listActiveGames({ appId: 'tyrants' });
   // Cap on PLAUSIBLE games, not raw rows: the store is shared and dominated by
   // other games, so slicing the raw list just re-scans the same foreign rows
   // every sweep and never reaches ours.
