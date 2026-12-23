@@ -29,6 +29,8 @@ function makeG() {
       '3': { color: 'orange', trophyHall: { black: 3, red: 0, orange: 0, blue: 0, white: 0 } },
     },
     troops,
+    siteControl: {},
+    controlMarkers: {},
     log: [] as string[],
     cardsPlayedThisTurn: [],
   } as any;

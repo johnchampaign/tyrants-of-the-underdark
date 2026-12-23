@@ -7,7 +7,7 @@
 import { CardRegistry } from './registry';
 import { Mechanics } from './mechanics';
 import type { EffectContext, EffectHandler, PendingChoice } from './types';
-import { placeSpy, assassinateTroop, deployTroop, hasPresence, returnSpy, returnTroop, moveTroop } from './map-state';
+import { placeSpy, assassinateTroop, deployTroop, hasPresence, returnSpy, returnTroop, moveTroop, recomputeSiteControl, siteOf } from './map-state';
 import { SITES } from '../data/sites';
 import { ROUTES } from '../data/routes';
 import { TROOP_SPACES, sitesSpaces, routeSpaces } from '../data/troop-spaces';
@@ -2275,14 +2275,17 @@ export function takeTrophyAndPlace(opts: { count: number; ownerPid?: string; whi
       if (!spaceId) { ctx.handlerState = null; return true; } // declined → stop
       const { playerId: srcId, color, label } = state.picked;
       const src = ctx.G.players[srcId];
-      if ((src.trophyHall[color] ?? 0) > 0) {
+      if ((src.trophyHall[color] ?? 0) > 0 && spaceId in ctx.G.troops && !ctx.G.troops[spaceId]) {
         src.trophyHall[color] = (src.trophyHall[color] ?? 0) - 1;
         // Place the token of that color (NOT the active player's color, unless
         // the color happens to be the active player's).
-        if (!ctx.G.troops[spaceId]) {
-          ctx.G.troops[spaceId] = color;
-          Mechanics.log(ctx.G, `P${Number(ctx.actorId) + 1} took ${label} trophy and placed ${color} at ${spaceId}`);
-        }
+        ctx.G.troops[spaceId] = color;
+        // Recompute control of the parent site: without this, a troop placed
+        // here never registered as controlling the site, so end-game scoring
+        // (which reads G.siteControl) missed it (#117).
+        const sid = siteOf(spaceId);
+        if (sid) recomputeSiteControl(ctx.G, [sid]);
+        Mechanics.log(ctx.G, `P${Number(ctx.actorId) + 1} took ${label} trophy and placed ${color} at ${spaceId}`);
       }
       state = { remaining: state.remaining - 1 };
       ctx.handlerState = state;
