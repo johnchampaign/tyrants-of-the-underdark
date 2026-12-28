@@ -8,7 +8,7 @@
 // forever with a player at zero troops. The fix re-checks the trigger in
 // turn.onEnd, so it fires by the end of whatever turn the barracks empties on.
 import { CreateGameReducer, InitializeGame } from 'boardgame.io/internal';
-import { TyrantsGame, type TyrantsState } from '../src/game';
+import { TyrantsGame, endGameReason, type TyrantsState } from '../src/game';
 import { decideAiMove } from '../src/ai/random-ai';
 
 type BgState = { G: TyrantsState; ctx: { currentPlayer: string; turn: number; gameover?: unknown } };
@@ -78,6 +78,27 @@ function toCleanSeat0(): BgState {
                : reducer(state, action('endTurn', [], pid));
   }
   check('game reaches gameover after the trigger round finishes', !!state.ctx.gameover);
+}
+
+// 4. The game says WHY it is ending (#118): the last deck card goes while six
+//    cards are still face up, which looked like the game stopping for nothing.
+{
+  for (const lastSeatOfRound of [false, true]) {
+    const injected = structuredClone(toCleanSeat0()) as BgState;
+    injected.G.market.deck = [];
+    injected.ctx.turn = lastSeatOfRound ? 20 : 19;
+    const state = reducer(injected, action('endTurn', [], '0'));
+    const msgs = (state.G.log as unknown as Array<string | { msg?: string }>)
+      .map(e => typeof e === 'string' ? e : e.msg ?? '');
+    const line = msgs.find(m => m.startsWith('End of game:')) ?? '';
+    check(`log names the empty market deck (last seat of round: ${lastSeatOfRound})`, line.includes('market deck ran out'));
+    check('log says whether the round has turns left',
+      line.includes(lastSeatOfRound ? 'last turn of the round' : 'when this round finishes'));
+    check('game over at once only after the last seat', !!state.ctx.gameover === lastSeatOfRound);
+  }
+  const G = structuredClone(toCleanSeat0().G) as TyrantsState;
+  G.players['1'].barracksLeft = 0;
+  check('reason names the player with no troops', endGameReason(G) === 'P2 deployed their last troop');
 }
 
 console.log(ok ? '\nALL ENDGAME-TRIGGER TESTS PASSED' : '\nTESTS FAILED');

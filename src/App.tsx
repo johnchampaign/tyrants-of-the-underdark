@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useMemo, useRef, useState } from 
 import { Client } from 'boardgame.io/react';
 import type { BoardProps } from 'boardgame.io/react';
 import { recordPlay, recordFinish, type PlayOutcome } from 'digital-boardgame-framework';
-import { TyrantsGame, BASE_ACTION_POWER_COST, COLORS, SELECTABLE_COLORS, type TyrantsState, type CardRef, type Color, concedeEndsGame } from './game';
+import { TyrantsGame, BASE_ACTION_POWER_COST, COLORS, SELECTABLE_COLORS, type TyrantsState, type CardRef, type Color, concedeEndsGame, endGameReason } from './game';
 import { MapView } from './components/MapView';
 import { CardCalibration } from './components/CardCalibration';
 import { CostVerify } from './components/CostVerify';
@@ -1335,10 +1335,13 @@ export function Board({ G, ctx, moves }: BoardProps<TyrantsState>) {
 
   // Shown instead of the action bar once the game is over and the player has
   // stepped back into the board to look around.
+  const endReason = G.endGameTriggeredAtTurn !== null ? endGameReason(G) : null;
+  const endedNormally = !!ctx.gameover && !(ctx.gameover as { byForfeit?: boolean }).byForfeit;
   const reviewBanner = (ctx.gameover && reviewingBoard) ? (
     <div style={{ marginTop: 16, padding: 10, background: '#3a2055', borderRadius: 4,
       display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
       <span style={{ fontWeight: 'bold' }}>Game over — this is the final board.</span>
+      {endedNormally && endReason && <span>It ended because {endReason}.</span>}
       <button onClick={() => setReviewingBoard(false)}
         style={{ padding: '6px 12px', background: '#5a3380', color: '#fff', border: 'none', borderRadius: 4, cursor: 'pointer' }}>
         ← Back to results
@@ -1699,6 +1702,11 @@ export function Board({ G, ctx, moves }: BoardProps<TyrantsState>) {
           </div>
         )}
         <h1 style={{ margin: 0 }}>Game Over</h1>
+        {endedNormally && endReason && (
+          <div style={{ marginTop: 6, fontSize: 15, opacity: 0.85 }}>
+            The game ended because {endReason}. Everyone has had the same number of turns.
+          </div>
+        )}
         <button onClick={() => setReviewingBoard(true)}
           title="Go back to the finished board — the map, the log and every pile, exactly as the game ended."
           style={{ marginTop: 10, padding: '8px 16px', background: '#3a2055', color: '#e6e1f2',
@@ -2086,7 +2094,7 @@ export function Board({ G, ctx, moves }: BoardProps<TyrantsState>) {
         {' · '}{pileButton('Trophies', Object.values(p.trophyHall).reduce((s, n) => s + n, 0), () => { setPilePlayer(null); setPileView('trophy'); })}
         {' · '}Barracks: {p.barracksLeft} · Spies: {p.spiesLeft}
         {' · '}<b style={{ color: '#ffcc44' }}>VP: {p.vp}</b>
-        {G.endGameTriggeredAtTurn !== null && <span style={{ color: '#ffcc44', marginLeft: 8 }}>· Final round!</span>}
+        {endReason && <span title={`Final round because ${endReason}.`} style={{ color: '#ffcc44', marginLeft: 8 }}>· {ctx.gameover ? 'Game over' : 'Final round!'}</span>}
       </div>
       <div style={{ marginTop: 6, fontSize: 12 }}>
         {(() => {

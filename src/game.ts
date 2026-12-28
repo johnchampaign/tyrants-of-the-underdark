@@ -454,12 +454,32 @@ function pushUndoSnapshot(G: TyrantsState, currentPlayer: string): void {
 }
 
 /** Trigger end-of-game when any player empties their barracks OR the market deck runs out. */
-function checkEndGameTriggers(G: TyrantsState, ctx: { turn: number }) {
+function checkEndGameTriggers(G: TyrantsState, ctx: { turn: number; numPlayers: number }) {
   if (G.endGameTriggeredAtTurn !== null) return;
   if (G.market.deck.length === 0 || Object.values(G.players).some(p => p.barracksLeft <= 0)) {
     G.endGameTriggeredAtTurn = ctx.turn;
-    Mechanics.log(G, `End-of-game triggered (turn ${ctx.turn}). Round will finish.`);
+    const tail = ctx.turn % ctx.numPlayers === 0
+      ? 'This is the last turn of the round, so the game ends after it.'
+      : 'The game ends when this round finishes.';
+    Mechanics.log(G, `End of game: ${endGameReason(G)}. ${tail}`);
   }
+}
+
+/** Plain-words reason the end of the game was triggered, for the log and the
+ *  results screen. The six face-up market cards outlive the deck, so a player
+ *  can see a full market and think the game stopped for nothing (#118).
+ *  Derived rather than stored, so older saves get it too: a market deck never
+ *  refills, so if it still has cards the trigger can only have been barracks
+ *  (even if a returned troop has since put that player back above zero). */
+export function endGameReason(G: TyrantsState): string {
+  const reasons: string[] = [];
+  if (G.market.deck.length === 0) {
+    reasons.push('the market deck ran out (the cards still face up in the market don\'t count)');
+  }
+  const empty = Object.entries(G.players).filter(([, p]) => p.barracksLeft <= 0)
+    .map(([pid]) => `P${Number(pid) + 1}`);
+  if (empty.length > 0) reasons.push(`${empty.join(' and ')} deployed their last troop`);
+  return reasons.length > 0 ? reasons.join(', and ') : 'a player deployed their last troop';
 }
 
 /** Seats still playing their own game — not conceded, not abandoned. */
