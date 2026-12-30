@@ -56,6 +56,9 @@ function makeMovesProxy(
   return moves as unknown as BoardProps<TyrantsState>['moves'];
 }
 
+/** How often a window nobody is using checks for moves and chat. */
+const IDLE_POLL_MS = 60_000;
+
 export function OnlinePlay({ gameId, token }: { gameId: string; token: string }) {
   // Identity (anon or signed-in), kept in a ref so each move carries it to the
   // server — per-move attribution is robust + race-free (turns are sequential).
@@ -71,6 +74,10 @@ export function OnlinePlay({ gameId, token }: { gameId: string; token: string })
   const { view, yourTurn, gameOver, you, ranked, submit, loading, error } =
     useGame<BgioState, TyrantsAction>(client, {
       pollMs: 2000,
+      // A window nobody is using (5 min with no input and no news) drops to once a
+      // minute, so one left open doesn't eat Cloudflare's daily request limit.
+      // Input, or a move arriving, returns it to full speed at once.
+      idlePollMs: IDLE_POLL_MS,
       trackLegalActions: false,
       // Match the submit budget. A poll isn't always a cheap read: if the AI
       // seat is mid-turn the server finishes that turn before answering, and
@@ -237,7 +244,7 @@ export function OnlinePlay({ gameId, token }: { gameId: string; token: string })
       </div>
       <Board {...boardProps} />
       {humanSeatCount >= 2 && (
-        <ChatPanel client={messagingClient} you={(you ?? '0') as string} seatLabel={labelForSeat} />
+        <ChatPanel client={messagingClient} idlePollMs={IDLE_POLL_MS} you={(you ?? '0') as string} seatLabel={labelForSeat} />
       )}
     </BoardModeContext.Provider>
   );
